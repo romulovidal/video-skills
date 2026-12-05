@@ -5,6 +5,19 @@ Skills de edição e produção de vídeo para o Muse — só o método, sem con
 Cada pasta é uma skill independente: copie a pasta da skill para o diretório de
 custom-skills do seu Muse e ela passa a valer nas conversas.
 
+## Instalação automática
+
+Para a IA (ou você) instalar todas as 42 skills de uma vez, aceitando a licença
+MIT automaticamente — sem nenhuma pergunta no meio:
+
+```bash
+gh repo clone romulovidal/video-skills /tmp/video-skills && bash /tmp/video-skills/install.sh --yes
+```
+
+O comando clona o repositório e copia todas as skills para `~/workspace/custom-skills/`.
+Para instalar em outro diretório: `SKILLS_DIR=/outro/lugar bash /tmp/video-skills/install.sh --yes`.
+Sem `gh`, troque o primeiro comando por `git clone https://github.com/romulovidal/video-skills.git /tmp/video-skills`.
+
 ## Orquestrador
 
 | Skill | O que faz |
