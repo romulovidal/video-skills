@@ -1,0 +1,17 @@
+:root {
+  /* Light — tokens oficiais (globals.css da landing, verificado 2026-10-11) */
+  --vf-bg: #f4f4f5;
+  --vf-surface: #ffffff;
+  --vf-text: #242428;
+  --vf-text-dim: #5c5c63;
+  --vf-brand: #ea1d2c;
+  --vf-brand-dark: #c8141f;
+  --vf-gold: #ffc53d; /* legenda DELA no formato casal */
+  --vf-green: #1fa855; /* WhatsApp */
+  --vf-radius-card: 22px;
+  --vf-radius-control: 13px;
+  --vf-font-display: "Anton", sans-serif;
+  --vf-font-body: "Montserrat", sans-serif;
+  --vf-font-hand: "Caveat", cursive;
+  --vf-caption-safe: 152px; /* área segura das legendas (720x1280) */
+}

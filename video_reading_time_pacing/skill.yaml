@@ -1,0 +1,23 @@
+name: video_reading_time_pacing
+title: Video Reading Time Pacing
+description: Calculate on-screen reading time from character count, hold each text beat long enough for viewers to read it, and measure the pauses between spoken lines against the set standard before producing a narrated video.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-625a022a
+  - message:3d358014
+  - message:a37d829e
+  - message:acd1bcd9
+  - message:assistant-msg-2ad371cb
+  measurement:
+    proxy_metric_id: narration_pause_rework_rate
+    success_criterion: Zero delivered narrated videos in the window need a rework because pauses were identical, glued at 0.00 seconds, or missing after a verse or refrain, and each delivery lists the measured pause after every spoken line in its REVIEW.md. A window with no qualifying delivery is inconclusive, not a pass.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-24 the user corrected the pause pattern twice (message:3d358014, message:a37d829e) and the assistant measured the failure in finished audio (message:assistant-msg-625a022a): morning prayer 7 of 8 pauses identical at 0.50s, afternoon prayer all 8 pauses at 0.00s with lines glued, night prayer 6 of 8 pauses near 0.65s. The user ordered a pause standard on 2026-11-23, but it lives only in MEMORY.md; video_reading_time_pacing covers calculated holds for text beats and gives no pause bands, no measurement step, and no rejection rule for spoken lines, so the failure recurred across three videos in one day. A separate mid-sentence silence hole (message:assistant-msg-2ad371cb) came from reticences sent to the voice. This update adds the pause bands and the measure-and-record gate to the existing managed skill in place.'
+  review_after: 2026-12-24T23:32:48.020850+00:00
+  reviewed_at: 2026-11-24T23:32:48.020850+00:00
+  run_id: sirun_0dd0baadb9594d9181a5efff4284c5d9

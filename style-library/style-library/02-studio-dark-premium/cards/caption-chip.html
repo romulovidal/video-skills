@@ -1,0 +1,23 @@
+<!-- caption-chip · Studio Dark Premium · overlay
+     Grupo de legenda palavra-por-palavra, cor por voz (ELA dourado / ELE branco).
+     Posicionar ACIMA da área segura de 152 px da base. -->
+<div class="sd-cap" data-who="ELE">
+  <span class="sd-cap-w" data-slot="fala">texto da fala</span>
+</div>
+<style>
+  .sd-cap {
+    display: inline-block;
+    background: rgba(10, 10, 13, 0.82);
+    border: 1px solid var(--sd-border);
+    border-radius: var(--sd-radius-control);
+    padding: 10px 18px;
+  }
+  .sd-cap .sd-cap-w {
+    font-family: var(--sd-font-body);
+    font-weight: 800;
+    font-size: 40px;
+    color: var(--sd-text);
+  }
+  .sd-cap[data-who="ELA"] .sd-cap-w { color: var(--sd-gold); }
+  .sd-cap[data-who="ELE"] .sd-cap-w { color: #ffffff; }
+</style>

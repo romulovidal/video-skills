@@ -1,0 +1,21 @@
+name: video_study_source_check
+title: Verify Video Study Source Before Analysis
+description: Verify the exact clip behind a study link and trace every measured claim to a fresh measurement of that file before writing a ficha or updating patterns.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 68173fca
+  - 1e56afa6
+  - fichas/exemplo-ficha.md
+  measurement:
+    proxy_metric_id: video_study_source_error_rate
+    success_criterion: Zero video studies in the window use the wrong clip or publish a ficha with a timestamp, pause, count or structure time that is not traceable to a fresh measurement of the verified file, and each ficha records its source identity block. A window with no video study is inconclusive, not a pass.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-11 a Threads share-link study used the wrong 2:51 justice and grace clip instead of the correct 5:28 Lucas 3:1-2 clip in the same post, and the corrected ficha still carried invented pauses (7 pauses, longest 1.26s at 1:02, versus re-measured 61 pauses, longest 2.42s at 4:56), swapped structure times, wrong plural times and a dichotomy that does not exist, with errors leaking into PADROES.md. aprendiz-de-videos already says claims come from measured sources, but gives no identity check for a share link resolving to multiple clips and no re-measurement rule after a correction; local-verify-before-asserting covers repo, build and pricing claims and video_asset_provenance_qc covers product-video screens, so neither closes this gap. Other candidates were checked and rejected: mystery-series paper-first and map-pin rules are already in MEMORY.md, Encomendas barrel and GRANT lessons are already in AGENTS.md, approval friction has no skill fix, all cron runs in the window succeeded, and the 120 terminal tool failures carry no error detail beyond terminal_reason failed.'
+  review_after: 2026-12-11T23:13:35.253390+00:00
+  reviewed_at: 2026-11-11T23:13:35.253390+00:00
+  run_id: sirun_b71ef73e71ef4acfabdea600dcff1d02

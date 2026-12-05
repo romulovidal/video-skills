@@ -1,0 +1,32 @@
+<!-- price-slam-card · Studio Dark Premium · takeover
+     Cartão do clímax de preço (estado pousado). A ANIMAÇÃO ScoreSlam (pairar 2,6x c/ blur ->
+     queda 6f ease-in -> pouso spring + anel/fragmentos/shake/FlashCut) está descrita no
+     DESIGN.md do pacote e implementada na fonte (FlashCut/ScoreSlam). -->
+<div class="sd-slam">
+  <div class="sd-slam-de" data-slot="de">DE R$ 99,90</div>
+  <div class="sd-slam-por" data-slot="por">POR R$ 49,90</div>
+</div>
+<style>
+  .sd-slam {
+    background: linear-gradient(160deg, var(--sd-brand) 0%, var(--sd-brand-dark) 100%);
+    border-radius: var(--sd-radius-card);
+    padding: 44px 52px;
+    text-align: center;
+    box-shadow: 0 0 90px var(--sd-glow), 0 24px 60px rgba(0, 0, 0, 0.55);
+  }
+  .sd-slam-de {
+    font-family: var(--sd-font-body);
+    font-weight: 700;
+    font-size: 36px;
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: line-through;
+    text-decoration-thickness: 5px;
+  }
+  .sd-slam-por {
+    font-family: var(--sd-font-display);
+    font-size: 96px;
+    color: #fff;
+    line-height: 1.05;
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+  }
+</style>

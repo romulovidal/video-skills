@@ -1,0 +1,130 @@
+{
+  "styles": [
+    {
+      "cards": [
+        {
+          "file": "01-light/cards/price-card.html",
+          "id": "price-card",
+          "kind": "overlay"
+        },
+        {
+          "file": "01-light/cards/whatsapp-cta.html",
+          "id": "whatsapp-cta",
+          "kind": "overlay"
+        },
+        {
+          "file": "01-light/cards/caption-chip.html",
+          "id": "caption-chip",
+          "kind": "overlay"
+        }
+      ],
+      "design": "01-light/DESIGN.md",
+      "id": "01-light",
+      "name": "Light",
+      "purpose": [
+        "sistema",
+        "faq-lojista",
+        "telas-reais"
+      ],
+      "source_production": "propaganda oficial + peças do sistema",
+      "tier": "brand",
+      "tokens": "01-light/tokens.css",
+      "effects": {
+        "engine": "padrao-hyperframes",
+        "gsap": "GSAP 3.15.1 completo local — core assets/js/gsap.min.js + plugins assets/js/gsap/ (copiar p/ assets/js do projeto, nunca CDN)",
+        "plugins": [
+          "SplitText",
+          "DrawSVGPlugin",
+          "MorphSVGPlugin",
+          "ScrambleTextPlugin",
+          "MotionPathPlugin",
+          "CustomEase",
+          "Physics2DPlugin"
+        ],
+        "lottie": "lottie-web 5.13.0 local (assets/js/lottie.min.js)",
+        "lottie_pack": "assets-lottie/",
+        "lottie_catalog": "assets-lottie/CATALOGO.md",
+        "installed": "2026-11-08",
+        "registry_bank": "hf-blocos/ — 22 blocos/componentes do HyperFrames Registry como fonte local editável (já localizados: GSAP local, sem Google Fonts). WebGPU pode não estar disponível: aurora/flowing-gradient/godrays não renderizam; demais são WebGL1/DOM",
+        "shader_transitions": "@hyperframes/shader-transitions 0.9.23 local (assets/js/hyperframes-shader-transitions.global.js) — HyperShader.init, 14 transições shader entre cenas DOM",
+        "gl_transitions": "gl-transitions 3.0.0 — 186 shaders GLSL em assets/gl-transitions/ (184 MIT; InvertedPageCurl BSD-2, StereoViewer BSD-3) + runner local assets/js/gl-transition-runner.js (setProgress pela timeline)",
+        "pixi": "PixiJS 7.4.2 + pixi-filters 5.1.1 locais (pixi.min.js + pixi-filters.js) — piloto: ticker parado, render manual por seek",
+        "dotlottie": "@lottiefiles/dotlottie-web 0.82.1 local (assets/js/dotlottie/, WASM local) — setFrame() dirige; prontidão = isReady",
+        "tsparticles": "tsParticles 4.5.3 local (tsparticles-seeded.iife.js) — APROVADO no portão: setRandom(seed) + autoPlay off + pause() + passo fixo update({value:1000/30, factor:2}) + draw(true); 2 renders byte-idênticos (tsp-gate/)",
+        "three": "Three.js local (assets/js/three.module.min.js + three-addons/) — plataforma candidata 3D/shader, dirigir de t",
+        "proof_expansion": "vídeo de prova de efeitos (7 segmentos conferidos frame a frame)",
+        "effect_assets": {
+          "kenney": "assets-kenney/ (CC0 — texturas de partículas, fumaça, light masks, kits 3D GLB; CATALOGO.md na pasta)",
+          "overlays": "assets-overlays/ (21 clipes overlay — Mixkit só Free License verificado item a item + Pexels; CATALOGO.md)",
+          "assets_3d": "assets-3d/ (HDRIs Poly Haven CC0 2K + fundos Trianglify stills com seed; CATALOGO.md)",
+          "boards": "assets-boards/ (74 boards HTML MIT 1920×1080 adaptáveis p/ 9:16 — dirigir via WAAPI; CATALOGO.md)",
+          "meteocons": "assets-lottie/meteocons/ (+44 Lottie de clima MIT — seção no CATALOGO.md do assets-lottie)"
+        },
+        "wave3_refs": {
+          "mapas": "assets-mapas/ (MapLibre GL 4.7.1 + PMTiles z15 39 MB + estilos Protomaps CC0; crédito © OpenStreetMap contributors DENTRO da cena; jumpTo() por frame)",
+          "luts": "assets-luts/ (FreshLUTs CC0 + WaveSpeed 55 CC0 + cameraluts MIT — via lut3d)",
+          "isf": "assets-isf/ (shaders VIDVOX MIT — 263 single-pass aprovados, 47 persistentes BANIDOS; listas no CATALOGO)",
+          "ilustracoes": "assets-ilustracoes/ (Open Peeps + Humaaans + Open Doodles — CC0; unDraw só por item, nunca bulk)",
+          "emoji": "assets-emoji/ (Fluent Emoji MIT + Noto estático Apache-2.0)",
+          "ffmpeg_presets": "assets-ffmpeg-presets/PRESETS.md (arsenal do ffmpeg local: xfade 58+custom, minterpolate, vidstab, ducking sidechaincompress)",
+          "rembg": "assets-rembg/ (recorte de stills — rembg PINADO u2net Apache-2.0; NUNCA bria-rmbg)"
+        }
+      }
+    },
+    {
+      "cards": [
+        {
+          "file": "02-studio-dark-premium/cards/price-slam-card.html",
+          "id": "price-slam-card",
+          "kind": "takeover"
+        },
+        {
+          "file": "02-studio-dark-premium/cards/proof-card.html",
+          "id": "proof-card",
+          "kind": "overlay"
+        },
+        {
+          "file": "02-studio-dark-premium/cards/caption-chip.html",
+          "id": "caption-chip",
+          "kind": "overlay"
+        }
+      ],
+      "design": "02-studio-dark-premium/DESIGN.md",
+      "id": "02-studio-dark-premium",
+      "name": "Studio Dark Premium",
+      "purpose": [
+        "studio",
+        "casal",
+        "clientes",
+        "showreel"
+      ],
+      "source_production": "vídeo de lançamento (Remotion)",
+      "tier": "brand",
+      "tokens": "02-studio-dark-premium/tokens.css",
+      "effects": {
+        "engine": "premium-remotion",
+        "remotion": "4.0.541",
+        "packages": [
+          "@remotion/transitions@4.0.541",
+          "@remotion/light-leaks@4.0.541",
+          "@remotion/lottie@4.0.541",
+          "@remotion/media-utils@4.0.541"
+        ],
+        "craft": "video-shotcraft",
+        "lottie_pack": "assets-lottie/",
+        "lottie_catalog": "assets-lottie/CATALOGO.md",
+        "installed": "2026-11-08",
+        "padrao_expansion_note": "Arsenal expandido de 2026-11-08 (Registry/gl-transitions/Pixi/dotLottie/tsParticles) vale para o padrão (01-light); o Premium mantém @remotion/transitions + @remotion/light-leaks + @remotion/lottie + Shotcraft. Prova do padrão: vídeo de prova de efeitos",
+        "effect_assets": {
+          "overlays": "assets-overlays/ (21 clipes — usar via OffthreadVideo + mixBlendMode screen)",
+          "assets_3d": "assets-3d/ (HDRIs Poly Haven CC0 2K p/ cenas three)",
+          "meteocons": "assets-lottie/meteocons/ (+44 Lottie de clima MIT)"
+        },
+        "componentes": "remotion-componentes/ (Remocn 789 componentes MIT + lanes RemotionUI: TextAnimator, Maps, Shaders, Mograph — consultar CATALOGO.md antes de escrever componente novo)",
+        "lut": "assets-luts/ (FreshLUTs/WaveSpeed CC0 + cameraluts MIT — grade via lut3d no pós)"
+      }
+    }
+  ],
+  "updated": "2026-11-08",
+  "version": 1
+}

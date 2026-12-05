@@ -1,0 +1,33 @@
+<!-- proof-card · Studio Dark Premium · overlay
+     Cartão de prova com trecho de vídeo real de cliente.
+     REGRA: rótulo SÓ pelo segmento; selo "VÍDEO REAL DE CLIENTE"; a janela do trecho
+     deve ser varrida quadro a quadro — nenhum frame com nome do estabelecimento. -->
+<div class="sd-proof">
+  <div class="sd-proof-media" data-slot="midia"><!-- <video> do trecho --></div>
+  <div class="sd-proof-row">
+    <span class="sd-proof-seg" data-slot="segmento">CONFEITARIA</span>
+    <span class="sd-proof-selo" data-slot="selo">VÍDEO REAL DE CLIENTE</span>
+  </div>
+</div>
+<style>
+  .sd-proof {
+    background: var(--sd-surface);
+    border: 1px solid var(--sd-border);
+    border-radius: var(--sd-radius-card);
+    padding: 14px;
+  }
+  .sd-proof-media { border-radius: 14px; overflow: hidden; background: #000; }
+  .sd-proof-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 12px 6px 4px;
+  }
+  .sd-proof-seg {
+    font-family: var(--sd-font-display);
+    font-size: 30px; letter-spacing: 0.06em; color: var(--sd-text);
+  }
+  .sd-proof-selo {
+    font-family: var(--sd-font-body); font-weight: 800; font-size: 17px;
+    letter-spacing: 0.12em; color: var(--sd-bg);
+    background: var(--sd-gold); border-radius: 999px; padding: 6px 14px;
+  }
+</style>

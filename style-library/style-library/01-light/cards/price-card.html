@@ -1,0 +1,32 @@
+<!-- price-card · Light · overlay
+     Cartão de preço com "de" riscado e "por" em destaque.
+     Uso: copiar para compositions/, ligar tokens.css do pacote, preencher os data-slot. -->
+<div class="vf-price-card">
+  <div class="vf-price-de" data-slot="de">DE R$ 99,90</div>
+  <div class="vf-price-por" data-slot="por">POR R$ 49,90</div>
+</div>
+<style>
+  .vf-price-card {
+    background: var(--vf-surface);
+    border-radius: var(--vf-radius-card);
+    padding: 36px 44px;
+    text-align: center;
+    box-shadow: 0 18px 50px rgba(36, 36, 40, 0.18);
+  }
+  .vf-price-de {
+    font-family: var(--vf-font-body);
+    font-weight: 700;
+    font-size: 34px;
+    color: var(--vf-text-dim);
+    text-decoration: line-through;
+    text-decoration-color: var(--vf-brand);
+    text-decoration-thickness: 5px;
+  }
+  .vf-price-por {
+    font-family: var(--vf-font-display);
+    font-size: 84px;
+    letter-spacing: 0.01em;
+    color: var(--vf-brand);
+    line-height: 1.05;
+  }
+</style>

@@ -1,0 +1,28 @@
+:root {
+  /* Studio Dark Premium — extraido de src/theme.ts (projeto Remotion) */
+  --sd-bg: #0e0e11;
+  --sd-bg-alt: #121218;
+  --sd-surface: #17171d;
+  --sd-surface-2: #1e1e26;
+  --sd-border: rgba(255, 255, 255, 0.09);
+  --sd-brand: #ea1d2c;
+  --sd-brand-dark: #c8141f;
+  --sd-gold: #ffc53d; /* legenda DELA + destaques promo */
+  --sd-gold-glow: rgba(255, 197, 61, 0.35);
+  --sd-green: #1fa855; /* WhatsApp */
+  --sd-text: #f5f5f7;
+  --sd-text-dim: #a7a7b0;
+  --sd-text-mute: #6d6d76;
+  --sd-glow: rgba(234, 29, 44, 0.45);
+  --sd-radius-card: 22px;
+  --sd-radius-control: 13px;
+  --sd-font-display: "Anton", sans-serif;
+  --sd-font-body: "Montserrat", sans-serif;
+  --sd-font-hand: "Caveat", cursive;
+  --sd-caption-safe: 152px;
+  /* movimento (ver DESIGN.md) */
+  --sd-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --sd-ease-inout: cubic-bezier(0.83, 0, 0.17, 1);
+  --sd-ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --sd-ease-slam: cubic-bezier(0.55, 0.09, 0.68, 0.22);
+}

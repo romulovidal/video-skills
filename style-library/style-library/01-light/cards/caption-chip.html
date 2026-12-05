@@ -1,0 +1,23 @@
+<!-- caption-chip · Light · overlay
+     Grupo de legenda palavra-por-palavra. Cor por voz: defina data-who="ELA" (dourado)
+     ou data-who="ELE" (branco c/ texto grafite no tema claro). Respeitar a área segura
+     de 152 px na base do quadro: posicionar o chip ACIMA dela. -->
+<div class="vf-cap" data-who="ELE">
+  <span class="vf-cap-w" data-slot="fala">texto da fala</span>
+</div>
+<style>
+  .vf-cap {
+    display: inline-block;
+    background: rgba(36, 36, 40, 0.88);
+    border-radius: var(--vf-radius-control);
+    padding: 10px 18px;
+  }
+  .vf-cap .vf-cap-w {
+    font-family: var(--vf-font-body);
+    font-weight: 800;
+    font-size: 40px;
+    color: #fff;
+  }
+  .vf-cap[data-who="ELA"] .vf-cap-w { color: var(--vf-gold); }
+  .vf-cap[data-who="ELE"] .vf-cap-w { color: #ffffff; }
+</style>

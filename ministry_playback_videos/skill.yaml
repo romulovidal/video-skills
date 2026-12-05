@@ -1,0 +1,26 @@
+name: ministry_playback_videos
+title: Make Ministry Playback Videos
+description: Build ministry lyric playback videos with fixed two-line pages, a gold word-by-word sweep, a title-only lead-in when the song starts sung, and a local render.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:83b31dbc-2a62-809d-8317-9461cdf59577
+  - message:f3cb92b8-3de1-8509-b193-d0d69718a8e5
+  - message:c3645199
+  - message:31401948
+  - message:c8df418e
+  - assistant-msg-0d33c376-8d3e-499a-ace1-d74c4a9ba383
+  - message:e5be4fd3-2e6a-858f-906b-7b5cd3aab051
+  - assistant-msg-3ae882a0-effd-4604-8a75-6663e2af8475
+  measurement:
+    proxy_metric_id: playback_lead_in_pages_rework_rate
+    success_criterion: Zero delivered playbacks in the window need a rework because the title overlaps the lyrics, the lead-in ends at the wrong time, a page turns before both lines finish, or the render used the VPS, and each delivery lists its lead-in seconds, its first-word time and its render route. A window with no playback delivery is inconclusive, not a pass.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-19 the user set the playback lead-in rule and corrected it three times the same day (title must never overlap lyrics, flexible 5 to 7 second base, exact timing), and eight playbacks were delivered that day applying it, with Ao Unico verified in frames at a 6 second opening, first word at 0.66 seconds and 157 of 157 alignment. The pages rule from 2026-11-18 shipped as four v3 playbacks swapped on YouTube, and the v3 of O Meu Louvor E Fruto still carries the title-over-lyrics defect. No working skill covers this method: karaoke-maker builds Demucs karaoke tracks, not fixed ministry lyric pages, and video_reading_time_pacing covers calculated holds but not pages, lead-in timing or render route. The same day the user ordered playback renders local only, so the skill scopes that explicitly against studio_vps_render, which covers Studio padrao productions.'
+  review_after: 2026-12-19T23:13:36.694809+00:00
+  reviewed_at: 2026-11-19T23:13:36.694809+00:00
+  run_id: sirun_f8db05d22bcf4e61bce1d7d469fec5ab

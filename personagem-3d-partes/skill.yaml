@@ -1,0 +1,5 @@
+name: "personagem_3d_partes"
+title: "Personagem 3D por Partes"
+description: "Criar personagens animáveis em visual de render 3D (estilo Pixar) por partes separadas (cabeça, torso, braços, pernas, acessório) e animá-los no HyperFrames com GSAP — andar, acenar, gesticular. Personagem reutilizável para desenhos animados (ex.: bíblicos)."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,79 @@
+{
+  "cards": [
+    {
+      "file": "cards/price-slam-card.html",
+      "id": "price-slam-card",
+      "kind": "takeover",
+      "notes": "Climax ScoreSlam: ver receita completa no DESIGN.md (anel, fragmentos, shake, FlashCut).",
+      "slots": {
+        "de": {
+          "max_chars": 14,
+          "role": "preco antigo riscado"
+        },
+        "por": {
+          "max_chars": 14,
+          "role": "preco promocional do slam"
+        }
+      }
+    },
+    {
+      "file": "cards/proof-card.html",
+      "id": "proof-card",
+      "kind": "overlay",
+      "notes": "Rotulo SOMENTE pelo segmento. Nunca nome do estabelecimento.",
+      "slots": {
+        "midia": {
+          "role": "trecho de video real de cliente (janela varrida, sem nome em nenhum frame)"
+        },
+        "segmento": {
+          "max_chars": 18,
+          "role": "rotulo generico (ex.: CONFEITARIA, MARMITAS)"
+        },
+        "selo": {
+          "max_chars": 22,
+          "role": "selo fixo: VIDEO REAL DE CLIENTE"
+        }
+      }
+    },
+    {
+      "file": "cards/caption-chip.html",
+      "id": "caption-chip",
+      "kind": "overlay",
+      "slots": {
+        "fala": {
+          "max_chars": 42,
+          "role": "grupo de legenda palavra por palavra (por linha)"
+        },
+        "quem": {
+          "max_chars": 4,
+          "role": "ELA (dourado) ou ELE (branco)"
+        }
+      }
+    }
+  ],
+  "id": "02-studio-dark-premium",
+  "name": "Studio Dark Premium",
+  "version": 1,
+  "effects": {
+    "engine": "premium-remotion",
+    "remotion": "4.0.541",
+    "packages": [
+      "@remotion/transitions@4.0.541",
+      "@remotion/light-leaks@4.0.541",
+      "@remotion/lottie@4.0.541",
+      "@remotion/media-utils@4.0.541"
+    ],
+    "craft": "video-shotcraft",
+    "lottie_pack": "assets-lottie/",
+    "lottie_catalog": "assets-lottie/CATALOGO.md",
+    "installed": "2026-11-08",
+    "padrao_expansion_note": "Arsenal expandido de 2026-11-08 (Registry/gl-transitions/Pixi/dotLottie/tsParticles) vale para o padrão (01-light); o Premium mantém @remotion/transitions + @remotion/light-leaks + @remotion/lottie + Shotcraft. Prova do padrão: vídeo de prova de efeitos",
+    "effect_assets": {
+      "overlays": "assets-overlays/ (21 clipes — usar via OffthreadVideo + mixBlendMode screen)",
+      "assets_3d": "assets-3d/ (HDRIs Poly Haven CC0 2K p/ cenas three)",
+      "meteocons": "assets-lottie/meteocons/ (+44 Lottie de clima MIT)"
+    },
+    "componentes": "remotion-componentes/ (Remocn 789 componentes MIT + lanes RemotionUI: TextAnimator, Maps, Shaders, Mograph — consultar CATALOGO.md antes de escrever componente novo)",
+    "lut": "assets-luts/ (FreshLUTs/WaveSpeed CC0 + cameraluts MIT — grade via lut3d no pós)"
+  }
+}
