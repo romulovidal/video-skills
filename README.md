@@ -7,7 +7,7 @@ custom-skills do seu Muse e ela passa a valer nas conversas.
 
 ## Instalação automática
 
-Para a IA (ou você) instalar todas as 42 skills de uma vez, aceitando a licença
+Para a IA (ou você) instalar todas as 44 skills de uma vez, aceitando a licença
 MIT automaticamente — sem nenhuma pergunta no meio:
 
 ```bash
@@ -81,6 +81,8 @@ Sem `gh`, troque o primeiro comando por `git clone https://github.com/romulovida
 | `video-talkcraft` | Vídeo falado (talking-head) |
 | `character-design-continuity` | Consistência de personagem |
 | `personagem-3d-partes` | Personagem 3D animável por partes |
+| `oratoria` | Oratória e retórica — estrutura de falas que prendem, roteiro para falar e para o ElevenLabs v4 |
+| `direcao-vocal-arquetipos` | Direção de voz por arquétipos — etiquetas de emoção, stability e arco por cena no ElevenLabs v4 |
 
 ## Vídeo para anúncio
 
